@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Crea y guarda páginas y minijuegos en el navegador con Nixo IA.">
+<title>Nixo IA · Creaciones web</title>
+<link rel="icon" href="nixo.svg">
+<link rel="stylesheet" href="styles.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<header><a class="brand" href="./"><img src="nixo.svg" width="34" height="34" alt="">Nixo IA</a><nav aria-label="Navegación"><a href="#crear">Crear</a><a href="#creaciones">Mis creaciones</a></nav></header>
+<main>
+<section class="hero" id="crear">
+<div>
+<h1>Crea y prueba<br> tu próxima idea.</h1>
+<p>Arma una página o un minijuego desde el navegador. Tus creaciones se guardan en este dispositivo.</p>
+<form id="create">
+<label>Tipo de creación <select name="type"><option value="web">Página web</option><option value="game">Minijuego de búsqueda</option></select></label>
+<label>Nombre <input name="title" required maxlength="75" placeholder="Por ejemplo, Mi tienda de tenis"></label>
+<label>Descripción <textarea name="description" required maxlength="600" rows="3" placeholder="Describe tu página. En un juego, puedes escribir los objetos separados por comas."></textarea></label>
+<button type="submit">Crear proyecto</button>
+</form>
+<p id="status" role="status"></p>
+</div>
+<aside><img src="shoe-demo.jpg" width="900" height="600" alt="Tenis marfil con detalles verde bosque"><div><h2>Paso Norte</h2><p>Tienda de zapatos con un carrito interactivo.</p><a class="button secondary" href="tienda-ejemplo.html">Abrir tienda de ejemplo</a></div></aside>
+</section>
+<section id="creaciones" class="projects"><h2>Mis creaciones</h2><div id="list"></div><article id="preview" hidden></article></section>
+</main>
+<footer>Nixo IA · Edición web. Los proyectos se crean con plantillas y el chat con Ollama está disponible en la instalación para Mac.</footer>
+</body>
+</html>
