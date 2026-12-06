@@ -8,9 +8,10 @@
 <link rel="icon" href="nixo.svg">
 <link rel="stylesheet" href="styles.css">
 <script src="app.js" defer></script>
+<script src="chat.js" defer></script>
 </head>
 <body>
-<header><a class="brand" href="./"><img src="nixo.svg" width="34" height="34" alt="">Nixo IA</a><nav aria-label="Navegación"><a href="#crear">Crear</a><a href="#creaciones">Mis creaciones</a></nav></header>
+<header><a class="brand" href="./"><img src="nixo.svg" width="34" height="34" alt="">Nixo IA</a><nav aria-label="Navegación"><a href="#chat">Chat</a><a href="#crear">Crear</a><a href="#creaciones">Mis creaciones</a></nav></header>
 <main>
 <section class="hero" id="crear">
 <div>
@@ -26,8 +27,15 @@
 </div>
 <aside><img src="shoe-demo.jpg" width="900" height="600" alt="Tenis marfil con detalles verde bosque"><div><h2>Paso Norte</h2><p>Tienda de zapatos con un carrito interactivo.</p><a class="button secondary" href="tienda-ejemplo.html">Abrir tienda de ejemplo</a></div></aside>
 </section>
+<section id="chat" class="projects" aria-labelledby="chat-title">
+<h2 id="chat-title">Chat con Nixo</h2>
+<p>La IA funciona en tu dispositivo. El primer mensaje descarga un modelo público de alrededor de 512 MB. Usa Wi-Fi y un navegador actualizado.</p>
+<div id="chat-history" aria-live="polite"></div>
+<form id="chat-form"><label>Mensaje <textarea name="message" maxlength="1000" required rows="2" placeholder="Escribe tu pregunta"></textarea></label><button type="submit">Enviar a Nixo</button></form>
+<p id="chat-status" role="status"></p>
+</section>
 <section id="creaciones" class="projects"><h2>Mis creaciones</h2><div id="list"></div><article id="preview" hidden></article></section>
 </main>
-<footer>Nixo IA · Edición web. Los proyectos se crean con plantillas y el chat con Ollama está disponible en la instalación para Mac.</footer>
+<footer>Nixo IA · Edición web. Las creaciones usan plantillas. El chat web procesa tus mensajes en este dispositivo.</footer>
 </body>
 </html>

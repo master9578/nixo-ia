@@ -1,0 +1,6 @@
+.env*
+*.sqlite*
+*.db
+.nixo/
+node_modules/
+*.zip
