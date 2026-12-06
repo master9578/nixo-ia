@@ -26,10 +26,10 @@ self.onmessage = async ({ data }) => {
     const result = await engine([{ role: 'system', content: system }, ...data.messages.slice(-6)], {
       max_new_tokens: 120,
       do_sample: false,
-      return_full_text: false,
+      return_full_text: true,
     })
     const output = result[0]?.generated_text
-    const answer = typeof output === 'string' ? output : output?.at(-1)?.content
+    const answer = typeof output === 'string' ? output : output?.findLast(message => message.role === 'assistant')?.content
     if (!answer?.trim()) throw new Error('empty response')
     self.postMessage({ type: 'answer', text: answer.trim() })
   } catch {
